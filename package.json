@@ -20,7 +20,7 @@
   },
   "description": "Brian English Studio V7.9 - Homepage quick app recommendation sections removed; prebuilt static deploy package for Vercel.",
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "packageManager": "npm@10.8.0"
 }
